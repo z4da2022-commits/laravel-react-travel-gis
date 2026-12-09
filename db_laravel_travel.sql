@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 09, 2026 at 03:16 AM
+-- Generation Time: Dec 09, 2026 at 06:12 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -76,9 +76,9 @@ CREATE TABLE `categories` (
 --
 
 INSERT INTO `categories` (`id`, `name`, `slug`, `image`, `created_at`, `updated_at`) VALUES
-(5, 'Gunung', 'gunung', 'v5VE0jAmJxiWvdncW5zD149aXoKn8ewObjD0fUcD.png', '2026-11-17 12:05:42', '2026-11-17 12:05:42'),
-(6, 'Danau', 'danau', 'OH2DzN1ktI5bHxJvZkdyKRo8xA5OCenewsKnnf14.png', '2026-11-17 12:05:42', '2026-11-17 12:05:42'),
-(8, 'Pantai', 'pantai', '0FuAP6AdP8MHq1qWMyZvBnXAIGnbawHpGKwEY7TZ.png', '2026-11-17 12:05:42', '2026-12-08 19:09:46');
+(9, 'Kuliner', 'kuliner', 'ZoFe5B97cvufEHyCinQCjnPm93rfvvssz5fBscnl.png', '2026-12-08 19:36:39', '2026-12-08 20:02:23'),
+(10, 'Bandara', 'bandara', '9hqHCMzkFVP1QfW2Pw2b9WxLEO1QYCMbM9ESjUN9.png', '2026-12-08 20:02:55', '2026-12-08 20:02:55'),
+(11, 'Dermaga Wisata', 'dermaga-wisata', 'hU6frcSb9ReXvFIntGloc6BzrGqW5J8HOgh36dlj.png', '2026-12-08 20:04:12', '2026-12-08 20:04:12');
 
 -- --------------------------------------------------------
 
@@ -216,15 +216,15 @@ CREATE TABLE `places` (
 --
 
 INSERT INTO `places` (`id`, `title`, `slug`, `user_id`, `category_id`, `description`, `phone`, `website`, `office_hours`, `address`, `longitude`, `latitude`, `created_at`, `updated_at`) VALUES
-(3, 'Gunung Prau', 'gunung-prau', 6, 5, '<p>Gunung Prau berada di kawasan Dataran Tinggi Dieng, Jawa Tengah dan dikenal sebagai salah satu jalur pendakian favorit dengan pemandangan padang sabana luas serta panorama matahari terbit berlatar deretan gunung di Jawa Tengah.</p>', '-', '-', '24 Jam', 'Patakbanteng, Kec. Kejajar, Kabupaten Wonosobo, Jawa Tengah, Indonesia', '109.9225', '-7.1872', '2026-11-25 09:12:30', '2026-12-09 01:15:10'),
-(4, 'Gunung Tangkuban Perahu', 'gunung-tangkuban-perahu', 6, 5, '<p>Gunung Tangkuban Perahu merupakan wisata gunung berapi di kawasan Lembang, Bandung Barat yang terkenal dengan bentuknya menyerupai perahu terbalik serta pemandangan Kawah Ratu yang mudah dijangkau pengunjung.</p>', '-', '-', '08:00 - 17:00 WIB', 'Cikahuripan, Kec. Lembang, Kabupaten Bandung Barat, Jawa Barat, Indonesia', '107.6098', '-6.7596', '2026-11-25 09:12:30', '2026-12-09 01:15:10'),
-(5, 'Gunung Bromo', 'gunung-bromo', 6, 5, '<p>Gunung Bromo adalah gunung berapi aktif di Taman Nasional Bromo Tengger Semeru yang terkenal dengan pemandangan matahari terbit dari Puncak Penanjakan, hamparan lautan pasir berbisik, dan kawah aktifnya.</p>', '-', '-', '24 Jam', 'Area Gn. Bromo, Podokoyo, Kec. Tosari, Pasuruan, Jawa Timur, Indonesia', '112.9530', '-7.9425', '2026-11-25 09:12:30', '2026-12-09 01:15:10'),
-(6, 'Pantai Jimbaran', 'pantai-jimbaran', 6, 8, '<p>Pantai Jimbaran terkenal dengan suasana pantainya yang tenang, air laut yang jernih, serta deretan restoran hidangan laut bakar di tepi pantai yang menjadi tempat favorit wisatawan untuk menikmati matahari terbenam.</p>', '-', '-', '07:00 - 23:00 WITA', 'Jimbaran, Kec. Kuta Sel., Kabupaten Badung, Bali, Indonesia', '115.1669', '-8.7745', '2026-12-02 13:35:18', '2026-12-09 01:25:40'),
-(7, 'Pantai Parangtritis', 'pantai-parangtritis', 6, 8, '<p>Pantai Parangtritis merupakan wisata pantai legendaris di pesisir selatan Yogyakarta yang menawarkan panorama gumuk pasir, tebing karang di sisi timur, serta beragam aktivitas wisata seperti menyusuri bibir pantai sambil menikmati pemandangan senja.</p>', '-', '-', '24 Jam', 'Kec. Kretek, Kabupaten Bantul, Daerah Istimewa Yogyakarta, Indonesia', '110.3324', '-8.0257', '2026-12-02 13:35:18', '2026-12-09 01:25:40'),
-(8, 'Pantai Tanjung Tinggi', 'pantai-tanjung-tinggi', 6, 8, '<p>Pantai Tanjung Tinggi adalah pantai eksotis di Pulau Belitung yang terkenal sebagai lokasi syuting film Laskar Pelangi. Daya tarik utamanya berupa hamparan pasir putih bersih, air laut berwarna biru jernih, serta susunan batu granit raksasa di tepi pantai.</p>', '-', '-', '24 Jam', 'Kec. Sijuk, Kabupaten Belitung, Kepulauan Bangka Belitung, Indonesia', '107.7214', '-2.5533', '2026-12-02 13:35:18', '2026-12-09 01:25:40'),
-(9, 'Danau Beratan Bedugul', 'danau-beratan-bedugul', 6, 6, '<p>Danau Beratan Bedugul adalah danau pegunungan yang ikonik di kawasan sejuk Bedugul, Tabanan, Bali. Dikenal dengan pemandangan Pura Ulun Danu Beratan yang tampak mengapung di atas permukaan air yang tenang serta udara pegunungan yang menyegarkan.</p>', '-', '-', '07:00 - 19:00 WITA', 'Candikuning, Kec. Baturiti, Kabupaten Tabanan, Bali, Indonesia', '-8.2752', '-8.2752', '2026-12-02 13:35:18', '2026-12-09 01:25:40'),
-(10, 'Situ Patenggang', 'situ-patenggang', 6, 6, '<p>Situ Patenggang adalah destinasi wisata danau alami yang terletak di kawasan sejuk Ciwidey, Bandung Selatan. Dikelilingi oleh hamparan perkebunan teh yang hijau dan udara pegunungan yang segar, pengunjung dapat berkeliling danau menggunakan perahu atau bersantai di tepi danau.</p>', '-', '-', '08:00 - 17:00 WIB', 'Patengan, Kec. Rancabali, Kabupaten Bandung, Jawa Barat, Indonesia', '107.3578', '-7.1667', '2026-12-02 13:35:18', '2026-12-09 01:25:40'),
-(11, 'Pantai Kuta Bali', 'pantai-kuta-bali', 6, 8, '<p>Pantai Kuta merupakan destinasi wisata pantai paling ikonik di Bali yang terkenal dengan hamparan pasir putihnya yang luas, ombak yang cocok untuk berselancar bagi pemula, serta pemandangan matahari terbenam yang memukau.</p>', '-', '-', '24 Jam', 'Jl. Pantai Kuta, Kuta, Kabupaten Badung, Bali, Indonesia', '115.1686', '-8.7185', '2026-12-02 13:35:18', '2026-12-09 01:25:40');
+(12, 'Gudeg Yu Djum Wijilan', 'gudeg-yu-djum-wijilan', 6, 9, '<p>Gudeg Yu Djum merupakan destinasi wisata kuliner legendaris khas Yogyakarta yang menyajikan nasi gudeg manis gurih lengkap dengan krecek, ayam kampung, dan telur bacem.</p>', '-', '-', '06:00 - 22:00 WIB', 'Jl. Wijilan No.167, Panembahan, Kec. Kraton, Kota Yogyakarta, Daerah Istimewa Yogyakarta', '110.3667', '-7.8048', '2026-12-08 19:38:42', '2026-12-08 19:38:42'),
+(13, 'Sate Maranggi Haji Yetty', 'sate-maranggi-haji-yetty', 6, 9, '<p>Sate Maranggi Haji Yetty adalah destinasi kuliner ikonik di Purwakarta yang terkenal dengan daging sapi dan kambing empuk berbumbu khas serta sambal tomat segar.</p>', '-', '-', '08:00 - 21:00 WIB', 'Jl. Raya Cibungur, Cibungur, Kec. Bungursari, Kabupaten Purwakarta, Jawa Barat', '107.4682', '-6.4947', '2026-12-08 20:08:26', '2026-12-08 20:08:26'),
+(14, 'Seafood Bantong Kelapa Dua Depok', 'seafood-bantong-kelapa-dua-depok', 6, 9, '<p>Seafood Bantong Kelapa Dua merupakan tempat kuliner hidangan laut populer di kawasan Cimanggis, Depok yang menyajikan beragam menu kepiting, kerang, udang, cumi saus padang, serta ikan bakar dengan porsi melimpah dan harga terjangkau.</p>', '-', '-', '15:00 - 01:00 WIB', 'Jl. Klp. Dua Raya No.2-55, Tugu, Kec. Cimanggis, Kota Depok, Jawa Barat 16451', '106.8428', '-6.3547', '2026-12-08 20:10:52', '2026-12-08 20:10:52'),
+(15, 'Dermaga Marina Ancol', 'dermaga-marina-ancol', 6, 11, '<p>Dermaga Marina Ancol adalah pelabuhan wisata modern di pesisir Jakarta Utara yang menjadi titik keberangkatan utama kapal cepat menuju berbagai pulau wisata di Kepulauan Seribu.</p>', '-', 'https://ancol.com', '06:00 - 21:00 WIB', 'Jl. Lodan Timur No.7, Ancol, Kec. Pademangan, Kota Jakarta Utara, DKI Jakarta', '106.8351', '-6.1187', '2026-12-08 20:13:39', '2026-12-08 20:13:39'),
+(16, 'Dermaga Sanur Bali', 'dermaga-sanur-bali', 6, 11, '<p>Dermaga Sanur merupakan pelabuhan wisata modern di pesisir timur Denpasar, Bali yang melayani penyeberangan kapal cepat menuju Nusa Penida dan Nusa Lembongan dengan pemandangan pantai matahari terbit.</p>', '-', '-', '06:00 - 18:00 WITA', 'Jl. Hang Tuah, Sanur Kaja, Denpasar Selatan, Kota Denpasar, Bali', '115.2627', '-8.6754', '2026-12-08 20:14:58', '2026-12-08 20:14:58'),
+(17, 'Bandara Internasional Soekarno-Hatta', 'bandara-internasional-soekarno-hatta', 6, 10, '<p>Bandara Internasional Soekarno-Hatta adalah bandara udara utama yang melayani penerbangan domestik dan internasional wilayah Jabodetabek dengan fasilitas terminal modern dan akses kereta bandara.</p>', '138', 'https://soekarnohatta-airport.co.id', '24 Jam', 'Pajang, Kec. Benda, Kota Tangerang, Banten', '106.6558', '-6.1256', '2026-12-08 20:21:45', '2026-12-08 20:21:45'),
+(18, 'Bandara Internasional I Gusti Ngurah Rai', 'bandara-internasional-i-gusti-ngurah-rai', 6, 10, '<p>Bandara Internasional I Gusti Ngurah Rai merupakan pintu gerbang udara utama Pulau Bali yang berlokasi di Tuban, Badung dan melayani jutaan wisatawan setiap tahun.</p>', '172', 'https://bali-airport.com', '24 Jam', 'Jalan Raya Gusti Ngurah Rai, Tuban, Kec. Kuta, Kabupaten Badung, Bali', '115.1675', '-8.7482', '2026-12-08 20:25:17', '2026-12-08 20:25:17'),
+(19, 'Plataran Dharmawangsa', 'plataran-dharmawangsa', 6, 9, '<p>merupakan restoran fine dining bernuansa rumah joglo klasik Jawa di kawasan Kebayoran Baru, Jakarta Selatan yang menyajikan kuliner autentik Nusantara berkelas dengan suasana yang nyaman dan eksklusif.</p>', '021-29044167', 'https://plataran.com', '11:00 - 22:00 WIB', 'Jl. Dharmawangsa Raya No.6, Pulo, Kec. Kby. Baru, Kota Jakarta Selatan, DKI Jakarta 12160', '106.8016', '-6.2564', '2026-12-08 20:34:16', '2026-12-08 20:34:16'),
+(20, 'Seribu Rasa Gunawarman', 'seribu-rasa-gunawarman', 6, 9, '<p>Seribu Rasa Gunawarman adalah destinasi kuliner Nusantara premium di Kebayoran Baru, Jakarta Selatan yang menghadirkan hidangan tradisional Indonesia dan Asia Tenggara berkelas dengan ruang makan privat bagi tamu VIP dan keluarga besar.</p>', '021-7227518', 'https://arenacorp.com', '11:00 - 22:00 WIB', 'Jl. Gunawarman No.28, Selong, Kec. Kby. Baru, Kota Jakarta Selatan, DKI Jakarta 12110', '106.8084', '-6.2351', '2026-12-08 20:39:19', '2026-12-08 20:39:19');
 
 -- --------------------------------------------------------
 
@@ -245,15 +245,15 @@ CREATE TABLE `place_images` (
 --
 
 INSERT INTO `place_images` (`id`, `place_id`, `image`, `created_at`, `updated_at`) VALUES
-(30, 11, 'z4dHTPj93FOrR3hAiHI6EEbEqMNTZlCE20C4ec8J.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(31, 10, 'h8pWU7oO6KZCQcIzkBNjhEaRKkZp8nOhCeoh5g7K.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(32, 9, 'zxPvgZwu5yWVHZz7QjS2PqzpWdjhWFUwnIX5tidK.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(33, 8, 's28RSJbeNOsBCgpB4v6aZrNSwqKFZ0iD7KIejK6K.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(34, 7, 'kbSw3vbRJGV6VVobIs8jA6s0UhqPJZ1eO4fmTWGu.webp', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(35, 6, 'Bb3mYKiSB0m2xO06clNNAE4n8QOG5m0ga3Yxn583.webp', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(36, 5, '9yq1Kx4crc273DR2W5zNmlMZkPTuUFwlAqyC3kFZ.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(37, 4, '6PKAWxhbDyL5VMzbfuWnoQvbZ0IH5JzSa1OkA8yL.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(38, 3, 'k8rQp7IN8ChEVvyyumuep41ddXh8nDD9xBddmlkk.webp', '2026-11-25 09:13:05', '2026-12-09 01:15:10');
+(39, 12, 'akcvO2mjpmhSdt69kIeFJPX4QB9wmzNoKaH8eVtt.jpg', '2026-12-08 19:38:42', '2026-12-08 19:38:42'),
+(40, 13, 'payRnnl04sa7FWnIoHx78ukP16wXPBguKPJugj66.webp', '2026-12-08 20:08:26', '2026-12-08 20:08:26'),
+(41, 14, 'XAKfCd7GU7UJ8qao9Eemd1vugpMwH78x23ZRdNPV.jpg', '2026-12-08 20:11:54', '2026-12-08 20:11:54'),
+(42, 15, 'kA6kmQXiqgOjxStJ9IypI6iJA2WfKyjYPINedDCW.jpg', '2026-12-08 20:15:54', '2026-12-08 20:15:54'),
+(45, 18, 'EpYOfWYnLtgRKREUAiajTdaqjwaM7XDrGjQ1VD8J.jpg', '2026-12-08 20:25:17', '2026-12-08 20:25:17'),
+(52, 16, 'kh0K77m5Y9TMR1ZTpAnyUDO7sNDJEPwVowGuUIqk.jpg', '2026-12-08 20:45:28', '2026-12-08 20:45:28'),
+(54, 20, 'SPXdICAzSdQxVJD9WBCWjdXZ18Ag0Ie4n8HK8e4s.jpg', '2026-12-08 20:48:40', '2026-12-08 20:48:40'),
+(60, 19, '7HfR40ZxD5o7vh9UBEPbgkqDcSHNMDU7ZsMTQ2Jt.jpg', '2026-12-08 20:56:18', '2026-12-08 20:56:18'),
+(61, 17, 'SlUi4eERtFvN7tCjfOgOTW7fKbtAscXaFQRJF8A7.jpg', '2026-12-08 20:57:17', '2026-12-08 20:57:17');
 
 -- --------------------------------------------------------
 
@@ -324,9 +324,10 @@ CREATE TABLE `sliders` (
 --
 
 INSERT INTO `sliders` (`id`, `user_id`, `image`, `created_at`, `updated_at`) VALUES
-(10, 6, 'HdpAKV5ZcfgVWZ0L3lQzoOd83hMQTWkmZaSaY4O5.jpg', '2026-11-21 08:44:10', '2026-12-09 01:55:00'),
-(11, 6, 'lw88DHRExh0NEY5EjzaqpaWz3JfGkrsmI8UnQcxp.jpg', '2026-11-21 08:44:10', '2026-12-09 01:55:00'),
-(12, 6, 'ARfTFEx3h6Qkxv8Ksq4krjzcGGc97TD3GC2GN7Be.jpg', '2026-11-21 08:44:10', '2026-12-09 01:55:00');
+(15, 6, 'whZpP3WfTq6Pi7CUe5KYdLCym1dsxlwXQJTE8SBH.jpg', '2026-12-08 20:26:02', '2026-12-08 20:26:02'),
+(19, 6, 'ugljnBCdXK8yAz9tew6zYXZ1mRUR0eTAF1AYOzf7.jpg', '2026-12-08 20:27:02', '2026-12-08 20:27:02'),
+(23, 6, '995JuQUDnqBWwu34hl4kt73VVO9Dfu8eKdsBH8C5.jpg', '2026-12-08 20:44:54', '2026-12-08 20:44:54'),
+(25, 6, 'H4Kx7yfvh2oTksF9iQqFa2IefzlG0htNn98BK2b4.jpg', '2026-12-08 20:56:58', '2026-12-08 20:56:58');
 
 -- --------------------------------------------------------
 
@@ -461,7 +462,7 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `categories`
 --
 ALTER TABLE `categories`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
 
 --
 -- AUTO_INCREMENT for table `failed_jobs`
@@ -491,19 +492,19 @@ ALTER TABLE `personal_access_tokens`
 -- AUTO_INCREMENT for table `places`
 --
 ALTER TABLE `places`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
 
 --
 -- AUTO_INCREMENT for table `place_images`
 --
 ALTER TABLE `place_images`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=39;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=62;
 
 --
 -- AUTO_INCREMENT for table `sliders`
 --
 ALTER TABLE `sliders`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;
 
 --
 -- AUTO_INCREMENT for table `users`
