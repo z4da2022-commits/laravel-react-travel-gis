@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 09, 2026 at 02:38 AM
+-- Generation Time: Dec 09, 2026 at 03:16 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -78,7 +78,7 @@ CREATE TABLE `categories` (
 INSERT INTO `categories` (`id`, `name`, `slug`, `image`, `created_at`, `updated_at`) VALUES
 (5, 'Gunung', 'gunung', 'v5VE0jAmJxiWvdncW5zD149aXoKn8ewObjD0fUcD.png', '2026-11-17 12:05:42', '2026-11-17 12:05:42'),
 (6, 'Danau', 'danau', 'OH2DzN1ktI5bHxJvZkdyKRo8xA5OCenewsKnnf14.png', '2026-11-17 12:05:42', '2026-11-17 12:05:42'),
-(8, 'Pantai', 'pantai', 'Kvs74aDkqH7WM0NyWapixXw53J0URWcxSVOwDw0A.png', '2026-11-17 12:05:42', '2026-11-17 12:05:42');
+(8, 'Pantai', 'pantai', '0FuAP6AdP8MHq1qWMyZvBnXAIGnbawHpGKwEY7TZ.png', '2026-11-17 12:05:42', '2026-12-08 19:09:46');
 
 -- --------------------------------------------------------
 
@@ -245,35 +245,6 @@ CREATE TABLE `place_images` (
 --
 
 INSERT INTO `place_images` (`id`, `place_id`, `image`, `created_at`, `updated_at`) VALUES
-(1, 3, 'rPjEoTFBRMxhpCoUxo1oFHELfUzpMVsOpOp8acLp.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(2, 3, '7e10wiFjgnsWMNnQaf3YAvFsgs9ExTx8YMrXxmgi.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(3, 3, 'NjhCqhEFIBZU9C9mUIJkS3Gr4YUB0iGKl5hVTMAU.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(4, 4, 'RkyZoLRqtKBHCuNeA1NxYgy5mcDPkQ2U5DzkrP8P.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(5, 4, 'nEFB2rvmtcUoETp5XjWAtFH1VyTJrG9sbyXrMHwg.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(6, 4, 'Y7pSpycgjUig50xx1Ydv6OVddTPGMudMTTQc7qcC.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(7, 5, 'IX8LaUPuUUt1JfJHAUdgfpfkwERTtcDZzK3EsmK3.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(8, 5, '6q5ArniK33TLIfJoV0GQt0zKy3jSa4N7PXs7KrrY.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(9, 5, 'EzZXU7iPAaXbOsE2MWfV8LToDlnw8x2JamIWQpmU.jpg', '2026-11-25 09:13:05', '2026-12-09 01:15:10'),
-(10, 6, 'uantGgskGHIb2BgkMIuunWwKsIwB6nLiuPem91k1.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(11, 6, 'KNQmoUrDmhp0fFS6zH3pouatXF6oF6NTMPBJKvcN.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(12, 6, '8C116fsNU2wXx3TQHd654o2b7YidRaI2IL6FcNfK.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(13, 7, 'oi9C5h1WFEol3gIfsraQEK5m0SgXFGvwJlpWaYuB.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(14, 7, 'qcvZJrMYtfzrkbxtzzaIZ9h7CDAS5WBSdD9h1mKH.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(15, 7, 'WOsgJawcw3wkVlE8n1ojLwhDCcVhCcaTe4GbmXsz.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(16, 8, 'TTaINjQ2w3TqQROJ0ogH833YEPvfymQnTz7tx3ey.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(17, 8, '8rmbgcFNXzjBLU9CbJQgUnqXYdZzxYyx7C2tw0BU.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(18, 8, 'lRydjwSuZqVtIRaClFkJi7iFuhMbNlHkE60oRSi1.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(19, 9, '0Fxj688SdX2EPpUMxHsvnthgS4hTX6pTxxgYCTfW.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(20, 9, '8RZg03hHhsNqW3qifkcoR7POZOfwWJQB9bUOuKVj.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(21, 9, 'GHBvBZPbEoyr9PjtzWF7ioAJNhUM4O9474S5TUIX.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(22, 10, 'Csu5B0J9zA0Lm7pgjhVHXeqoL6m6yNWfxiQlocBF.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(23, 10, '4O2N4rDxlLrVfXXYx3iRxR4bRyNlkI5HnVhJ1Kny.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(24, 10, 'rc04J4Kn006rk0XaQ5MTAYAU9Qd7UH4F1sqKb0CY.webp', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(25, 11, 'ixJAiYygHH8GTjZ92ivCJ0oRpcIyyyi8ItxruoNc.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(26, 11, 'pO011mW6u5qn20jDo3vKHUzeiiHKXfwYx0uBO6HS.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(27, 11, 'HCkQrZLhlLIqGn5sa62TfnhtLSeuPU5MQbFfmx6R.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(28, 11, 'VKMG0i22XWpS4Y8a3GyataRBezQfLMKlW1R4pFs8.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
-(29, 11, 'tWIhwQsrO7saNGnZ6NXtvcBtDqgYWwiCCU9IxsrC.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
 (30, 11, 'z4dHTPj93FOrR3hAiHI6EEbEqMNTZlCE20C4ec8J.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
 (31, 10, 'h8pWU7oO6KZCQcIzkBNjhEaRKkZp8nOhCeoh5g7K.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
 (32, 9, 'zxPvgZwu5yWVHZz7QjS2PqzpWdjhWFUwnIX5tidK.jpg', '2026-12-02 13:36:00', '2026-12-09 01:25:40'),
@@ -353,12 +324,9 @@ CREATE TABLE `sliders` (
 --
 
 INSERT INTO `sliders` (`id`, `user_id`, `image`, `created_at`, `updated_at`) VALUES
-(3, 6, 'RN15ljvE9vOOtmtNTMRoCvrc1mOusxGUOLTuVRL2.jpg', '2026-11-21 08:44:10', '2026-11-21 08:44:10'),
-(4, 6, 'QCi6mLT4OkVGNKEZ8AMt6MmcCUdY9eC0vAIbtQna.jpg', '2026-11-21 08:44:10', '2026-11-21 08:44:10'),
-(5, 6, 'v0uOR8z3eeV4EmW8I6u0JZo40gumYaQ0WyjdSyn1.jpg', '2026-11-21 08:44:10', '2026-11-21 08:44:10'),
-(6, 6, 'tIzu9vqpMVEhaoLxfj3GpcJxEyTm5a88andxtLst.jpg', '2026-11-21 08:44:10', '2026-11-21 08:44:10'),
-(7, 6, 'SaFXhjA3dufrBM20UN1DDSJgUIwp0DOrUJmjdGu5.jpg', '2026-11-21 08:44:10', '2026-11-21 08:44:10'),
-(9, 6, 'Dg0fQPm2eSWcDyGjetwbj0tAfbqOnDN64piZ4I7k.jpg', '2026-11-21 08:44:10', '2026-11-21 08:44:10');
+(10, 6, 'HdpAKV5ZcfgVWZ0L3lQzoOd83hMQTWkmZaSaY4O5.jpg', '2026-11-21 08:44:10', '2026-12-09 01:55:00'),
+(11, 6, 'lw88DHRExh0NEY5EjzaqpaWz3JfGkrsmI8UnQcxp.jpg', '2026-11-21 08:44:10', '2026-12-09 01:55:00'),
+(12, 6, 'ARfTFEx3h6Qkxv8Ksq4krjzcGGc97TD3GC2GN7Be.jpg', '2026-11-21 08:44:10', '2026-12-09 01:55:00');
 
 -- --------------------------------------------------------
 
@@ -535,7 +503,7 @@ ALTER TABLE `place_images`
 -- AUTO_INCREMENT for table `sliders`
 --
 ALTER TABLE `sliders`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
 -- AUTO_INCREMENT for table `users`
