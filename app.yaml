@@ -6,8 +6,9 @@ env:
   APP_ENV: production
   APP_KEY: base64:P9A9BXLuLtoUvwXCHTT6KbQxxRrg7jFqs9TpKuYcxkg=
   APP_DEBUG: "true"
-  APP_URL: https://wasmer.app  DB_CONNECTION: mysql
-  DB_HOST: https://tidbcloud.com
+  APP_URL: https://laravel-react-travel-gis.wasmer.app
+  DB_CONNECTION: mysql
+  DB_HOST: gateway01.ap-northeast-1.prod.aws.tidbcloud.com
   DB_PORT: "4000"
   DB_DATABASE: test
   DB_USERNAME: 4L6HTQPZnt5beDS.root
