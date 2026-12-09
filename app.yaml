@@ -1,0 +1,20 @@
+kind: wasmer.io/App.v0
+name: laravel-react-travel-gis
+package: .
+env:
+  APP_NAME: Travel GIS
+  APP_ENV: production
+  APP_KEY: base64:P9A9BXLuLtoUvwXCHTT6KbQxxRrg7jFqs9TpKuYcxkg=
+  APP_DEBUG: "true"
+  APP_URL: https://wasmer.app  DB_CONNECTION: mysql
+  DB_HOST: https://tidbcloud.com
+  DB_PORT: "4000"
+  DB_DATABASE: test
+  DB_USERNAME: 4L6HTQPZnt5beDS.root
+  DB_PASSWORD: XTFaRzESsYEjOln3
+  MYSQL_ATTR_SSL_CA: /etc/ssl/certs/ca-certificates.crt
+  SESSION_DRIVER: file
+  CACHE_STORE: file
+  QUEUE_CONNECTION: sync
+  JWT_SECRET: uS12Z07vDyrSfme1P5OEmfqr3hsmGfMckvK2i7nVhd3E5LYDyKop3j8ijbTvpPZY
+  JWT_SHOW_BLACKLIST_EXCEPTION: "true"
