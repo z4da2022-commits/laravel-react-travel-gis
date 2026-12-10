@@ -1,0 +1,78 @@
+{
+  "name": "Travel GIS",
+  "short_name": "Travel GIS",
+  "description": "Website Wisata Berbasis GIS (Geographic Information System)",
+  "theme_color": "#1976d2",
+  "background_color": "#fafafa",
+  "display": "standalone",
+  "scope": "./",
+  "start_url": "./",
+  "icons": [
+    {
+      "src": "storage\\categories\\0FuAP6AdP8MHq1qWMyZvBnXAIGnbawHpGKwEY7TZ.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "storage\\categories\\9hqHCMzkFVP1QfW2Pw2b9WxLEO1QYCMbM9ESjUN9.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "storage\\categories\\EFbBfoJIFEzX8viXSrk2yT1LcYeeeQFMmmKz2QNG.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "storage\\categories\\fTkwRAUKOwF4ncqFbM3vdxImIxFrBUcqdX8DNJpQ.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "storage\\categories\\hU6frcSb9ReXvFIntGloc6BzrGqW5J8HOgh36dlj.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "storage\\categories\\OH2DzN1ktI5bHxJvZkdyKRo8xA5OCenewsKnnf14.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "storage\\categories\\Uozu5j9Fe5sKm9Ru5DR4MWXSvXCuktKgfUGKpYE7.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "storage\\categories\\v5VE0jAmJxiWvdncW5zD149aXoKn8ewObjD0fUcD.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "storage\\categories\\YzjluORuXRddTZhb9nvIhLoiPiAQLaYWrnXsbyA9.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "storage\\categories\\ZoFe5B97cvufEHyCinQCjnPm93rfvvssz5fBscnl.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "storage\\sliders\\KQFUM8vmcc9FjB4oFwcHI5EmrZs44rYbHyrWUEmY.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
